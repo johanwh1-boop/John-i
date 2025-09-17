@@ -1,0 +1,2 @@
+# John-i
+Game theory 
